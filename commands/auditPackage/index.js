@@ -1,8 +1,7 @@
 var path = require('path');
-
 var celeri = require('celeri');
+var nspPackage = require('nsp-audit-package');
 
-var auditPackage = require('./../../lib/auditPackage');
 var prettyOutput = require('./../../lib/prettyOutput');
 
 // Command Description
@@ -21,15 +20,13 @@ celeri.option({
 // Action
 
 function action(data) {
-    auditPackage(path.resolve(process.cwd(), 'package.json'),
-      function (err, results) {
-        if (err) {
-            console.error(err);
-            process.exit(1);
-        }
+    var packagePath = path.resolve(process.cwd(), 'package.json');
 
-        // print results
-        prettyOutput(results);
+    nspPackage(packagePath, function (err, results) {
+      if (err) {
+          console.error(err);
+      }
+      prettyOutput(results);
     });
 }
 

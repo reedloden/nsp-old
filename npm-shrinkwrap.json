@@ -188,6 +188,179 @@
     "nsp-api": {
       "version": "1.0.3"
     },
+    "nsp-audit-package": {
+      "version": "0.2.0",
+      "dependencies": {
+        "silent-npm-registry-client": {
+          "version": "0.0.1",
+          "dependencies": {
+            "npm-registry-client": {
+              "version": "0.2.31",
+              "dependencies": {
+                "graceful-fs": {
+                  "version": "2.0.3"
+                },
+                "semver": {
+                  "version": "2.3.2"
+                },
+                "slide": {
+                  "version": "1.1.6"
+                },
+                "chownr": {
+                  "version": "0.0.2"
+                },
+                "mkdirp": {
+                  "version": "0.3.5"
+                },
+                "rimraf": {
+                  "version": "2.4.0",
+                  "dependencies": {
+                    "glob": {
+                      "version": "4.5.3",
+                      "dependencies": {
+                        "inflight": {
+                          "version": "1.0.4",
+                          "dependencies": {
+                            "wrappy": {
+                              "version": "1.0.1"
+                            }
+                          }
+                        },
+                        "inherits": {
+                          "version": "2.0.1"
+                        },
+                        "minimatch": {
+                          "version": "2.0.8",
+                          "dependencies": {
+                            "brace-expansion": {
+                              "version": "1.1.0",
+                              "dependencies": {
+                                "balanced-match": {
+                                  "version": "0.2.0"
+                                },
+                                "concat-map": {
+                                  "version": "0.0.1"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "once": {
+                          "version": "1.3.2",
+                          "dependencies": {
+                            "wrappy": {
+                              "version": "1.0.1"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "retry": {
+                  "version": "0.6.0"
+                },
+                "couch-login": {
+                  "version": "0.1.20"
+                },
+                "npmlog": {
+                  "version": "1.2.1",
+                  "dependencies": {
+                    "ansi": {
+                      "version": "0.3.0"
+                    },
+                    "are-we-there-yet": {
+                      "version": "1.0.4",
+                      "dependencies": {
+                        "delegates": {
+                          "version": "0.1.0"
+                        },
+                        "readable-stream": {
+                          "version": "1.1.13",
+                          "dependencies": {
+                            "core-util-is": {
+                              "version": "1.0.1"
+                            },
+                            "isarray": {
+                              "version": "0.0.1"
+                            },
+                            "string_decoder": {
+                              "version": "0.10.31"
+                            },
+                            "inherits": {
+                              "version": "2.0.1"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "gauge": {
+                      "version": "1.2.0",
+                      "dependencies": {
+                        "has-unicode": {
+                          "version": "1.0.0"
+                        },
+                        "lodash.pad": {
+                          "version": "3.1.0",
+                          "dependencies": {
+                            "lodash._basetostring": {
+                              "version": "3.0.0"
+                            },
+                            "lodash._createpadding": {
+                              "version": "3.6.0",
+                              "dependencies": {
+                                "lodash.repeat": {
+                                  "version": "3.0.0"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "lodash.padleft": {
+                          "version": "3.1.1",
+                          "dependencies": {
+                            "lodash._basetostring": {
+                              "version": "3.0.0"
+                            },
+                            "lodash._createpadding": {
+                              "version": "3.6.0",
+                              "dependencies": {
+                                "lodash.repeat": {
+                                  "version": "3.0.0"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "lodash.padright": {
+                          "version": "3.1.1",
+                          "dependencies": {
+                            "lodash._basetostring": {
+                              "version": "3.0.0"
+                            },
+                            "lodash._createpadding": {
+                              "version": "3.6.0",
+                              "dependencies": {
+                                "lodash.repeat": {
+                                  "version": "3.0.0"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "xtend": {
+              "version": "4.0.0"
+            }
+          }
+        }
+      }
+    },
     "nsp-audit-shrinkwrap": {
       "version": "1.0.3",
       "dependencies": {

@@ -3,8 +3,8 @@ var Code = require('code');
 var lab = exports.lab = Lab.script();
 var sinon = require('sinon');
 var rewire = require('rewire');
+var nspPackage = rewire('nsp-audit-package');
 
-var auditPackage = rewire('./../lib/auditPackage');
 var fixtures = require('./data/fixtures');
 var experiment = lab.experiment;
 var test = lab.test;
@@ -22,12 +22,12 @@ experiment('auditPackage', {timeout: 5000}, function() {
         validateStub.withArgs('qs').yields(null, fixtures['qs@0.5.x']);
         validateStub.yields(null, []);
 
-        auditPackage.__set__('validateModule', validateStub);
+        nspPackage.__set__('validateModule', validateStub);
         done();
     });
 
     after(function(done) {
-        auditPackage.validateModule.restore();
+        nspPackage.validateModule.restore();
         sandbox.restore();
         done();
     });
@@ -35,7 +35,7 @@ experiment('auditPackage', {timeout: 5000}, function() {
     test('should return a list of advisory for a vulnerable package',
         function(done) {
 
-        auditPackage('tests/data/vulnerable-package.json',
+        nspPackage('tests/data/vulnerable-package.json',
             function(err, results) {
             var qs = fixtures.qsVulnerabilityResponse;
 
@@ -48,7 +48,7 @@ experiment('auditPackage', {timeout: 5000}, function() {
 
     test('should return a valid list of ancestors', function(done) {
 
-        auditPackage('tests/data/transitive-dependency.json',
+        nspPackage('tests/data/transitive-dependency.json',
             function(err, results) {
 
             var ancestry = ['root@0.0.1',
@@ -69,7 +69,7 @@ experiment('auditPackage', {timeout: 5000}, function() {
 
         validateStub.returns([]);
 
-        auditPackage('tests/data/git-deps-package.json',
+        nspPackage('tests/data/git-deps-package.json',
             function(err, results) {
 
             expect(err).to.not.exist();
@@ -82,7 +82,7 @@ experiment('auditPackage', {timeout: 5000}, function() {
     test('should not break after auditing a non public module',
         function(done) {
 
-        auditPackage('tests/data/non-public-module.json',
+        nspPackage('tests/data/non-public-module.json',
             function(err, results) {
 
             expect(err).to.not.exist();
