@@ -18,7 +18,7 @@
     "nsp-audit-shrinkwrap": "^1.0.0",
     "osenv": "^0.1.0",
     "request": "^2.40.0",
-    "semver": "^4.3.3",
+    "semver": "^7.7.4",
     "silent-npm-registry-client": "^1.0.0",
     "speller": "^1.0.1",
     "strscanner": "0.0.8",
